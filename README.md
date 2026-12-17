@@ -1,5 +1,7 @@
 # Fusion 420
 
+<img align="right" src="https://raw.githubusercontent.com/DjKamma420/DjKamma420/main/mascot/fusion-analyst.png" alt="Fusion analyst mascot holding a purple crystal" width="88">
+
 Fabric client-side mod for **Minecraft 26.1.2** that calculates profitable Attribute Fusions in Hypixel SkyBlock.
 
 Fusion 420 reads the shards currently visible in the Fusion Machine, evaluates available recipes, fetches public Bazaar prices, and displays the most profitable combinations.
